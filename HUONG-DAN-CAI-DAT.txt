@@ -1,26 +1,20 @@
-PHONEBOX v0.11.3 - RAZER NEON & WORKSPACE SWITCHER (WINDOWS + MOBILE)
-=====================================================================
+PHONEBOX v0.11.3 - RAZER NEON & WORKSPACE SWITCHER (v2)
+=======================================================
 
-1. CAI DAT TREN WINDOWS
-   - Cach nhanh (khuyen dung): Chuot phai file "install-windows.ps1" -> Run with PowerShell
-     Hoac mo PowerShell trong thu muc giai nen va chay:
-       powershell -ExecutionPolicy Bypass -File .\install-windows.ps1
-     (Them tham so -ResetConfig neu muon sao luu config cu va tao lai 4 trang Razer Neon mac dinh)
-   - Cach chay truc tiep (Portable): Nhan dup "PhoneBoxAgent.exe" (giu file e_sqlite3.dll cung thu muc).
+1. CAI DAT TREN WINDOWS (DE LEN BAN CU TU DONG)
+   - Giai nen file .zip nay.
+   - Chuot phai vao "install-windows.ps1" -> "Run with PowerShell"
+     (Hoac trong PowerShell: powershell -ExecutionPolicy Bypass -File .\install-windows.ps1)
+   - Script se tu tat ban PhoneBox cu, ghi de dung thu muc %LOCALAPPDATA%\PhoneBox\app\,
+     tu nang cap config.json cu sang giao dien Razer Neon + 4 trang moi (van giu Wi-Fi pairing cu),
+     va tu mo http://127.0.0.1:8765/panel/
 
 2. CAI BROWSER EXTENSION (CHROME / EDGE / BRAVE)
    - Mo chrome://extensions (hoac edge://extensions / brave://extensions)
    - Bat "Developer mode" -> bam "Load unpacked"
-   - Chon thu muc "browser-extension" (hoac %LOCALAPPDATA%\PhoneBox\browser-extension)
-   - Icon extension hien badge "ON" mau xanh la (#44D62C) la thanh cong.
+   - Chon thu muc: %LOCALAPPDATA%\PhoneBox\browser-extension
 
-3. KET NOI DIEN THOAI (IPHONE / ANDROID)
-   Cach 1 (Khuyen dung - Browser Panel / PWA):
-     - Mo http://127.0.0.1:8765 -> General -> Wi-Fi & Tailscale
-     - Bat "Let the phone connect without the USB cable" va "Browser panel" -> Save -> Restart to apply
-     - Bam "Add a browser" -> dung dien thoai (cung Wi-Fi) quet ma QR, chap nhan chung chi HTTPS, nhap ma 8 ky tu
-     - Chon "Add to Home Screen" tren Safari/Chrome de mo toan man hinh.
-
-   Cach 2 (App Android APK):
-     - Go bo ban PhoneBox APK cu (neu co) roi cai file PhoneBox-0.11.3-RazerNeon-v2.apk
-     - Ket noi bang cap USB (bat USB Debugging) hoac quet QR Wi-Fi trong Settings.
+3. KET NOI DIEN THOAI
+   - Cach 1 (Khuyen dung - Browser Panel / PWA): Mo http://127.0.0.1:8765 -> General -> Wi-Fi & Tailscale
+     -> Bat Wi-Fi + Browser panel -> Save -> Restart to apply -> Add a browser -> quet QR tren dien thoai.
+   - Cach 2 (App Android APK): Go app PhoneBox cu tren dien thoai, cai PhoneBox-0.11.3-RazerNeon-v2.apk.
