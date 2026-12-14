@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PhoneBox Workspace Bridge</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="hdr">
+    <div class="brand">
+      <span class="dot" id="statusDot"></span>
+      <div>
+        <h1>PhoneBox Bridge</h1>
+        <p class="sub" id="statusText">Checking agent…</p>
+      </div>
+    </div>
+    <span class="badge" id="browserBadge">CHROME</span>
+  </header>
+
+  <section class="stats" aria-label="Live browser counts">
+    <div class="stat">
+      <span class="stat-val" id="winCount">0</span>
+      <span class="stat-lbl">Windows</span>
+    </div>
+    <div class="stat">
+      <span class="stat-val" id="groupCount">0</span>
+      <span class="stat-lbl">Groups</span>
+    </div>
+    <div class="stat">
+      <span class="stat-val" id="tabCount">0</span>
+      <span class="stat-lbl">Tabs</span>
+    </div>
+  </section>
+
+  <form class="cfg" id="cfgForm">
+    <div class="field-row">
+      <label class="field">
+        <span>Host</span>
+        <input id="hostInput" name="host" type="text" value="127.0.0.1" autocomplete="off" spellcheck="false">
+      </label>
+      <label class="field port">
+        <span>Port</span>
+        <input id="portInput" name="port" type="number" min="1024" max="65535" value="8765">
+      </label>
+    </div>
+    <div class="endpoint" id="endpointText">ws://127.0.0.1:8765/ws/browser-extension</div>
+    <p class="err" id="errText" hidden></p>
+    <div class="actions">
+      <button type="submit" class="btn primary">Save &amp; Reconnect</button>
+      <button type="button" class="btn" id="syncBtn">Sync Now</button>
+    </div>
+  </form>
+
+  <script src="popup.js"></script>
+</body>
+</html>

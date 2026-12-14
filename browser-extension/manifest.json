@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "PhoneBox Workspace Bridge",
+  "short_name": "PhoneBox Bridge",
+  "version": "1.0.0",
+  "description": "Streams Chromium browser windows, tabs, and tab groups to PhoneBox Workspace Switcher over local WebSocket.",
+  "permissions": [
+    "tabs",
+    "tabGroups",
+    "alarms",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "PhoneBox Workspace Bridge",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
